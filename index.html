@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Geovanildo Martins Pereira</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="dark">
+  <div class="grid-frame"></div>
+  <header class="topbar">
+    <div class="topbar__brand">
+      <span>&lt;Geovanildo/&gt;</span>
+      <small>Portfólio Interativo</small>
+    </div>
+    <nav class="topbar__nav" aria-label="Navegação principal">
+      <a data-action="scroll" data-target="about" href="#about">Sobre</a>
+      <a data-action="scroll" data-target="skills" href="#skills">Skills</a>
+      <a data-action="scroll" data-target="projects" href="#projects">Projetos</a>
+      <a data-action="scroll" data-target="academic" href="#academic">Acadêmico</a>
+      <a data-action="scroll" data-target="contact" href="#contact">Contato</a>
+    </nav>
+    <div class="topbar__command">
+      <input id="commandInput" type="text" placeholder="Buscar ou Digite um comando..." readonly />
+      <button id="commandOpen">Abrir</button>
+      <button id="themeToggle">Light</button>
+      <div class="command-menu" id="commandMenu" aria-hidden="true">
+        <a data-action="scroll" data-target="about" href="#about">Sobre</a>
+        <a data-action="scroll" data-target="skills" href="#skills">Skills</a>
+        <a data-action="scroll" data-target="projects" href="#projects">Projetos</a>
+        <a data-action="scroll" data-target="academic" href="#academic">Acadêmico</a>
+        <a data-action="scroll" data-target="contact" href="#contact">Contato</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero__content">
+        <p class="hero__label">Boot</p>
+        <h1>Formatar problemas. Desenhar soluções. Ensinar o processo.</h1>
+        <p class="hero__text">Olá, sou Geovanildo Martins Pereira. Licenciado em Informática, Designer Gráfico e Especialista em Suporte Técnico.</p>
+        <div class="hero__actions">
+          <a class="primary" data-action="scroll" data-target="projects" href="#projects">&gt; Executar_Portfólio.exe</a>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="hero__icons">
+          <div class="hero__icon hero__icon--teach"><span>EDU</span></div>
+          <div class="hero__icon hero__icon--hardware"><span>HW</span></div>
+          <div class="hero__icon hero__icon--design"><span>DSG</span></div>
+        </div>
+        <div class="hero__diagram">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="section-heading">
+        <span>Sobre.info</span>
+        <h2>Especificações do Sistema</h2>
+      </div>
+      <!-- NOVA PARTE: QUEM SOU EU -->
+      <div class="about__bio">
+        <div class="bio-image">
+          <!-- Coloque uma foto sua aqui (ex: foto-perfil.jpg). Se não tiver agora, deixe vazio, o CSS resolve -->
+          <img src="Foto_Geovanildo.jpg" alt="Foto de Geovanildo">
+        </div>
+        <div class="bio-text">
+          <h3>Geovanildo Martins Pereira</h3>
+          <p>
+                 Sou um profissional apaixonado por tecnologia, design e educação. Com formação técnica em Manutenção e Suporte em Informática, garanto que as engrenagens digitais funcionem com perfeição. Como Licenciado em Informática, trago a didática necessária para traduzir o mundo tecnológico para qualquer público. E, através da minha graduação em Design Gráfico, transformo soluções lógicas em experiências visuais cativantes e funcionais.
+          </p>
+        </div>
+      </div>
+      <!-- FIM DA NOVA PARTE -->
+      <div class="about__cards">
+        <article class="about-card">
+          <div class="about-card__icon"><img src="img/logica.jpg" alt="Lógica" /></div>
+          <h3>A Lógica</h3>
+          <p>Visão analítica para diagnosticar e reparar computadores, redes e criar soluções estáveis.</p>
+        </article>
+        <article class="about-card">
+          <div class="about-card__icon"><img src="estetica.jpg" alt="Estética" /></div>
+          <h3>A Estética</h3>
+          <p>Beleza funcional que transforma tecnologia fria em interfaces atraentes.</p>
+        </article>
+        <article class="about-card">
+          <div class="about-card__icon"><img src="img/didatica.jpg" alt="Didática" /></div>
+          <h3>A Didática</h3>
+          <p>Traduzo o tecniquês em aprendizado acessível para qualquer pessoa.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="skills" id="skills">
+      <div class="section-heading">
+        <span>Diagnóstico_de_Skills</span>
+        <h2>Monitor de Performance</h2>
+      </div>
+      <div class="skills-panel">
+        <div class="skills-tabs">
+          <button class="active" data-tab="design">Design Visual</button>
+          <button data-tab="tech">TI & Suporte</button>
+          <button data-tab="edu">Educação</button>
+        </div>
+        <div class="skills-table">
+          <div class="skill-group active" data-group="design">
+            <div class="skill-item" data-tip="Photoshop para imagens e apresentações visuais."><span>Canva</span><small>Operação em Alta Performance</small></div>
+            <div class="skill-item" data-tip="Illustrator para vetores e identidade visual."><span>Photoshop e Illustrator</span><small>Operação em Alta Performance</small></div>
+            <div class="skill-item" data-tip="Figma para protótipos com fluxo claro e funcional."><span>Figma</span><small>Operação em Alta Performance</small></div>
+            <div class="skill-item" data-tip="Identidade visual que converte percepção em experiência."><span>Identidade Visual</span><small>Operação em Alta Performance</small></div>
+            <div class="skill-item" data-tip="Tipografia pensada para leitura e hierarquia visual."><span>Tipografia</span><small>Operação em Alta Performance</small></div>
+          </div>
+          <div class="skill-group" data-group="tech">
+            <div class="skill-item" data-tip="Hardware confiável para suporte e manutenção."><span>Hardware</span><small>Sistema Estável</small></div>
+            <div class="skill-item" data-tip="Redes seguras e configuração de infraestrutura."><span>Redes</span><small>Sistema Estável</small></div>
+            <div class="skill-item" data-tip="Manutenção preventiva para evitar quedas e falhas."><span>Manutenção Preventiva</span><small>Sistema Estável</small></div>
+            <div class="skill-item" data-tip="Entendimento prático de sistemas operacionais."><span>Sistemas Operacionais</span><small>Sistema Estável</small></div>
+          </div>
+          <div class="skill-group" data-group="edu">
+            <div class="skill-item" data-tip="Didática que simplifica conteúdo complexo."><span>Didática</span><small>Compartilhamento Ativo</small></div>
+            <div class="skill-item" data-tip="Metodologias ágeis para estruturar a aprendizagem."><span>Metodologias Ágeis</span><small>Compartilhamento Ativo</small></div>
+            <div class="skill-item" data-tip="Criação de material de apoio claro e objetivo."><span>Material de Apoio</span><small>Compartilhamento Ativo</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="section-heading">
+        <span>Projetos_Compilados</span>
+        <h2>Log de Execução</h2>
+      </div>
+      <div class="filter-bar">
+        <button class="active" data-filter="all">Mostrar Todos</button>
+        <button data-filter="design">Design Gráfico</button>
+        <button data-filter="ti">Suporte/TI</button>
+        <button data-filter="edu">Educação</button>
+      </div>
+      <div class="project-grid">
+        <article class="project-card" data-category="design" data-project="manual">
+          <div class="project-card__thumb">
+            <img src="img/projeto1.jpg" alt="Capa do projeto Manual Visual de Marca" />
+          </div>
+          <h3>Manual Visual de Marca</h3>
+          <p>Identidade editorial com estrutura clara e aplicação prática.</p>
+          <button class="project-open" data-project="manual">Ver Plano de Aula</button>
+        </article>
+        <article class="project-card" data-category="ti" data-project="painel">
+          <div class="project-card__thumb">
+            <img src="img/projeto2.jpg" alt="Capa do projeto Painel de Capacidades" />
+          </div>
+          <h3>Painel de Capacidades</h3>
+          <p>Interface técnica para apresentar habilidades com clareza.</p>
+          <button class="project-open" data-project="painel">Ver Plano de Aula</button>
+        </article>
+        <article class="project-card" data-category="edu" data-project="curso">
+          <div class="project-card__thumb">
+            <img src="img/projeto3.jpg" alt="Capa do projeto Curso Didático Online" />
+          </div>
+          <h3>Curso Didático Online</h3>
+          <p>Formato educativo para traduzir teoria em prática visual.</p>
+          <button class="project-open" data-project="curso">Ver Plano de Aula</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="academic" id="academic">
+      <div class="section-heading">
+        <span>Repositório_Acadêmico</span>
+        <h2>Artigos, TCC e Projetos</h2>
+      </div>
+      <div class="file-list">
+        <a href="docs/Pereira_Letramento_2025_TCC.pdf" target="_blank" rel="noopener" class="file-item">
+          <div class="file-item__icon">📄</div>
+          <div class="file-item__info">
+            <h4>LETRAMENTO DIGITAL NO ENSINO FUNDAMENTAL:
+<p>Uma experiência de integração tecnológica e cidadania digital na escola pública.</p></h4>
+            <p>Trabalho de Conclusão de Curso • Ano: 2025</p>
+          </div>
+          <div class="file-item__action">&gt; Ler PDF</div>
+        </a>
+        <a href="seu-artigo.pdf" target="_blank" rel="noopener" class="file-item">
+          <div class="file-item__icon">📑</div>
+          <div class="file-item__info">
+            <h4>Projeto Letramento Digital: Aprendendo com as Tecnologias</h4>
+            <p>Realizado com alunos do 4º e 5º anos da escola pública da escola Nossa Senhora da Apresentação</p>
+          </div>
+          <div class="file-item__action">&gt; Ler PDF</div>
+        </a>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section-heading">
+        <span>Aguardando_Input</span>
+        <h2>Ping / Estabelecer Conexão</h2>
+      </div>
+      <div class="contact__layout">
+        <div class="prompt-box">
+          <div class="prompt-line">&gt; Iniciando protocolo de comunicação...</div>
+          <div class="prompt-line">&gt; Destinatário localizado.</div>
+          <div class="prompt-line">&gt; Deseja enviar uma mensagem? [S/N]</div>
+        </div>
+        <div class="contact__actions">
+          <a class="primary" href="https://wa.me/5584987338126" target="_blank" rel="noopener">&gt; Chamar no Zap</a>
+          <a class="secondary" href="mailto:https://mail.google.com/">E-mail</a>
+          <a class="secondary" href="docs/Geovanildo_Docencia.pdf" target="_blank" rel="noopener">Currículo Docência</a>
+          <a class="secondary" href="docs/Geovanildo_TI-Gestão.pdf" target="_blank" rel="noopener">Currículo TI/Gestão</a>
+        </div>
+      </div>
+      <footer class="site-footer">
+        <div class="footer-links"><a href="#">LinkedIn</a><a href="#">Curriculo Lattes</a></div>
+        <p>Desenvolvido com lógica técnica, visão estética e propósito educativo por Geovanildo Martins Pereira © 2026</p>
+      </footer>
+    </section>
+  </main>
+
+  <div class="tooltip" id="tooltip">Clique nos atalhos para navegar rápido pelos blocos do portfólio.</div>
+
+  <div class="modal" id="projectModal" aria-hidden="true">
+    <div class="modal__backdrop" data-action="close"></div>
+    <div class="modal__content">
+      <button class="modal__close" data-action="close">×</button>
+      <h3 id="modalTitle">Projeto</h3>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
